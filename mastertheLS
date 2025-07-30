@@ -1,0 +1,3 @@
+#!/bin/bashg
+
+ls -I .* -mup
