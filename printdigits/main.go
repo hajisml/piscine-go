@@ -2,7 +2,7 @@ package main
 
 import "github.com/01-edu/z01"
 
-func main()  {
+func main() {
 	var i rune = 48
 
 	for i <= 57 {
