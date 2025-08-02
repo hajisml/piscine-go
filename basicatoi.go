@@ -2,8 +2,7 @@ package piscine
 
 func BasicAtoi(s string) int {
 	sLen := len(s)
-	if (0 < sLen && sLen < 10) ||
-		(0 < sLen && sLen < 19) {
+	if 0 < sLen && sLen <= 19 {
 
 		if len(s) < 1 {
 			return 0
