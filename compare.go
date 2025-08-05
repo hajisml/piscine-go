@@ -10,7 +10,7 @@ func Compare(a, b string) int {
 	switch {
 	case a == b:
 		return 0
-	case runesA[0] != runesB[0]:
+	case a != b && runesA[0] != runesB[0]:
 		return -1
 	default:
 		return 1
