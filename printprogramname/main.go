@@ -12,6 +12,6 @@ func main() {
 
 	for _, ch := range programName {
 		z01.PrintRune(ch)
-		z01.PrintRune('\n')
 	}
+	z01.PrintRune('\n')
 }
