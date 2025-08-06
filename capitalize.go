@@ -18,7 +18,7 @@ func Capitalize(s string) string {
 			if letter >= 'a' && letter <= 'z' {
 				runeS[i] = (letter - 'a') + 'A'
 			}
-            continue
+			continue
 		}
 		if letter >= 'A' && letter <= 'Z' {
 			runeS[i] = (letter - 'A') + 'a'
