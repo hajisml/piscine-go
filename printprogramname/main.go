@@ -10,8 +10,10 @@ func main() {
 	args := os.Args
 	programName := args[0]
 
-	for _, ch := range programName {
-		z01.PrintRune(ch)
+	for i, ch := range programName {
+		if i > 1 {
+			z01.PrintRune(ch)
+		}
 	}
 	z01.PrintRune('\n')
 }
