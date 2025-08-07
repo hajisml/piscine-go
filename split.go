@@ -4,15 +4,19 @@ func Split(s, sep string) []string {
 	if s == "" {
 		return []string(nil)
 	}
-	sChangeable := []rune(s)
 	splitStr := []string{}
 
 	start := 0
-	for len(sep) <= len(sChangeable) {
-		i := Index(s[start:], sep)
-		splitStr = append(splitStr, string(sChangeable[:i]))
+	for len(sep) <= len(s) {
+		i := Index(s, sep)
+		if i >= 0 {
+			splitStr = append(splitStr, string(s[:i]))
+		} else if i == -1 {
+			splitStr = append(splitStr, s)
+			break
+		}
 		start = i + len(sep)
-		sChangeable = sChangeable[start:]
+		s = s[start:]
 	}
 
 	return splitStr
