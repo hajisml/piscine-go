@@ -7,7 +7,7 @@ func MakeRange(min, max int) []int {
 
 	cake := make([]int, max-min)
 
-	for i := 0; i < len(cake); i++ {
+	for i := range cake {
 		cake[i] = min + i
 	}
 
