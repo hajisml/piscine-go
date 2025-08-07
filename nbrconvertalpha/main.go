@@ -24,7 +24,7 @@ func main() {
 		for j := 0; j < len(str); j++ {
 			pos = pos*10 + int(str[j]-'0')
 		}
-		if pos >= 1 && pos <= 27 {
+		if pos >= 1 && pos <= 26 {
 			if inUppercase {
 				z01.PrintRune(rune(pos - 1 + 'A'))
 				continue
