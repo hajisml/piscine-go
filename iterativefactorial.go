@@ -10,7 +10,7 @@ func IterativeFactorial(nb int) int {
 	}
 	factorial := 1
 
-	for i := nb; i != 0; i-- {
+	for i := nb; i > 0; i-- {
 		factorial *= i
 	}
 
