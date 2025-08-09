@@ -5,9 +5,10 @@ func IterativeFactorial(nb int) int {
 		return 0
 	}
 
-	if nb == 0 {
+	if nb == 0 || nb == 1 {
 		return 1
 	}
+
 	factorial := 1
 
 	for i := nb; i > 0; i-- {
