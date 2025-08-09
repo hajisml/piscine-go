@@ -13,6 +13,9 @@ func IterativeFactorial(nb int) int {
 
 	for i := nb; i > 0; i-- {
 		factorial *= i
+		if factorial < nb { // handle the integer overflow because the count restarts
+			return 0
+		}
 	}
 
 	return factorial
