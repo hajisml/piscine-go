@@ -12,7 +12,7 @@ func setPoint(ptr *point) {
 	ptr.y = 21
 }
 
-func Itoa(num int) string {
+func ItA(num int) string {
 	strNum := ""
 
 	for num >= 10 {
@@ -35,8 +35,8 @@ func main() {
 
 	setPoint(points)
 
-	pointX := "x = " + Itoa(points.x)
-	pointY := "y = " + Itoa(points.y)
+	pointX := "x = " + ItA(points.x)
+	pointY := "y = " + ItA(points.y)
 
 	printStr(pointX)
 	printStr(", ")
