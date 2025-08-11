@@ -26,5 +26,5 @@ func main() {
 
 	content, _ := io.ReadAll(file)
 
-	fmt.Println(string(content))
+	fmt.Print(string(content))
 }
