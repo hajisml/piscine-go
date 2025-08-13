@@ -16,5 +16,6 @@ func JumpOver(str string) string {
 		jumpStr += string(v)
 		counter = 1
 	}
+	jumpStr += "\n"
 	return jumpStr
 }
