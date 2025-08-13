@@ -16,18 +16,20 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 			continue
 		}
 		if f(value, a[i+1]) == 1 {
-			for i, value := range a[:len(a)-1] {
-				if f(value, a[i+1]) == -1 {
+			for j, value := range a[:len(a)-1] {
+				if f(value, a[j+1]) == -1 {
 					return false
 				}
 			}
+			return true
 		}
 		if f(value, a[i+1]) == -1 {
-			for i, value := range a[:len(a)-1] {
-				if f(value, a[i+1]) == 1 {
+			for j, value := range a[:len(a)-1] {
+				if f(value, a[j+1]) == 1 {
 					return false
 				}
 			}
+			return true
 		}
 	}
 
