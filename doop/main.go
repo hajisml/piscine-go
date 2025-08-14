@@ -50,6 +50,10 @@ func main() {
 	}
 	args := os.Args[1:]
 
+	if len(args[0]) > 18 || len(args[2]) > 18 {
+		return
+	}
+
 	for i, nbr := range args[0] {
 		if i == 0 && nbr == '-' {
 			continue
