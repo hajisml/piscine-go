@@ -82,7 +82,6 @@ func main() {
 		return
 	case "-":
 		result = a - b
-		println(result)
 		os.Stdout.WriteString(ToStr(result) + "\n")
 		return
 	case "/":
