@@ -2,7 +2,7 @@ package piscine
 
 func IsSorted(f func(a, b int) int, a []int) bool {
 	for i, val := range a[:len(a)-1] {
-		if f(value, a[i+1]) == 0 {
+		if f(val, a[i+1]) == 0 {
 			continue
 		}
 		if f(val, a[i+1]) == 1 {
