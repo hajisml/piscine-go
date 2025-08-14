@@ -32,7 +32,7 @@ func ToStr(num int) string {
 		num = -num
 	}
 
-	for num > 10 {
+	for num >= 10 {
 		result = string(rune(num%10)+'0') + result
 		num = num / 10
 	}
@@ -82,6 +82,7 @@ func main() {
 		return
 	case "-":
 		result = a - b
+		println(result)
 		os.Stdout.WriteString(ToStr(result) + "\n")
 		return
 	case "/":
