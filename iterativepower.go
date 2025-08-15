@@ -3,7 +3,7 @@ package piscine
 func IterativePower(nb int, power int) int {
 	powered := nb * nb
 
-	for range power {
+	for i := power; i > 0; i-- {
 		powered += nb * nb
 	}
 
