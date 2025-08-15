@@ -4,10 +4,10 @@ func IterativePower(nb int, power int) int {
 	if power <= 0 {
 		return 0
 	}
-	powered := nb * nb
+	powered := 1
 
 	for i := power; i > 0; i-- {
-		powered += nb * nb
+		powered *= nb
 	}
 
 	if powered < nb {
