@@ -1,6 +1,7 @@
 package piscine
 
 func IterativePower(nb int, power int) int {
+	if nb <= 0 || power <= 0 
 	powered := nb * nb
 
 	for i := power; i > 0; i-- {
