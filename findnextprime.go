@@ -4,8 +4,11 @@ func FindNextPrime(nb int) int {
 	if nb < 0 {
 		return 2
 	}
-	for !IsPrime(nb) {
+	for i := 0; i < 10; i++ {
+		if IsPrime(nb) {
+			return nb
+		}
 		nb++
 	}
-	return nb
+	return 0
 }
