@@ -7,7 +7,7 @@ func Sqrt(nb int) int {
 	// newton's iterative method
 	// more iterations increase accuracy
 
-	for range 10 {
+	for i := 0; i < 10; i++ {
 		// z = z - (z*z - nbz) / (2 * z)
 		sqrt -= (sqrt*sqrt - nbFloat) / (2 * sqrt)
 	}
