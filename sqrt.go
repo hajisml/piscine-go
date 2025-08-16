@@ -4,6 +4,10 @@ func Sqrt(nb int) int {
 	sqrt := float64(nb)
 	nbFloat := float64(nb)
 
+	if nb == 0 {
+		return 0
+	}
+
 	// newton's iterative method
 	// more iterations increase accuracy
 
