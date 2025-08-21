@@ -1,27 +1,17 @@
 package piscine
 
 func SortListInsert(l *NodeI, data_ref int) *NodeI {
+	insertN := &NodeI{Data: data_ref}
+
 	if l == nil {
-		return &NodeI{Data: data_ref}
+		return insertN
 	}
 
-	length := 0
 	head := l
-
-	for l != nil {
-		l = l.Next
-		length++
+	for head.Next != nil {
+		head = head.Next
 	}
-	l = head
+	head.Next = insertN
 
-	for i := 0; i < length; i++ {
-		if l.Data <= data_ref && l.Next.Data >= data_ref {
-			insertN := &NodeI{Data: data_ref, Next: l.Next}
-			l.Next = insertN
-			break
-		}
-		l = l.Next
-	}
-	l = head
-	return l
+	return ListSort(l)
 }
